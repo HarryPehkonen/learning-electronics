@@ -12,6 +12,18 @@ I had to work out for myself, written down so the next pass starts further along
   limiting, rectifying, computing, and protecting. Ends with what turns any of them
   into an oscillator, and why that matters.
 
+- [**OSCILLATION.md**](OSCILLATION.md) — what makes a circuit oscillate (loop gain ≥ 1
+  *and* 360° of phase, at the same frequency), why negative feedback only postpones it,
+  what the phase margin actually measures, why the feedback network's Q rather than its
+  selectivity sets the frequency, and what to measure before trusting a circuit not to
+  oscillate.
+
+## Why these two sit together
+
+Every element in the first file is a way of making a circuit *hold* something: a current,
+a voltage, a state. The second file is the condition under which all of them stop holding
+it. The listing is the vocabulary; the oscillation note is the boundary.
+
 ## Reading it
 
 Every entry is meant to answer three questions: what does it do, how does the device
